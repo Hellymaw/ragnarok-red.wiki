@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Description
 
 ## Key Performance Indicators
