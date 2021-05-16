@@ -1,5 +1,3 @@
-# Team Members
-
 ### Aaron Helmore
 
 ### Thulith Wilfred
