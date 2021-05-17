@@ -11,7 +11,7 @@ I will be working on making the BLE mesh provisioning data persistent on the mes
 &emsp; -Implementing a master node that will synchronize slave nodes using UWB Clock Calibration Packets (CCP) <br />
 &emsp; -Slave nodes that can be synchronized using CCP from a master node <br />
 &emsp; -Implementing RTDOA algorithm on to a tag (mobile device), and computing ranging information onboard.  <br />
-3. Helping implementing BLE mesh network where possible.  <br />
+3. Assisting team members with implementing BLE mesh network where possible.  <br />
 
 ### Samih El Shoghri (45355318)
 - Poster
