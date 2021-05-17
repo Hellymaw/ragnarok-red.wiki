@@ -48,7 +48,7 @@ The nodes in the network follow a ring topology where one node is designated as 
 
 | Data Rate | PRF (MHz) | Preamble (Symbols) | Data Length (B) | Packet Duration (us) | 
 | ---       | ---       | ---      | ---         | ---- |
-| Mode 2    | 16        | 128      | 12          | 152 |
+| 6.8 Mbps    | 16        | 128      | 12          | 152 |
 
 
 ## Algorithms Used <br />
