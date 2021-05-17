@@ -37,6 +37,16 @@ The figure above, the intended approach for integrating project sub-systems.
 The figure above, shows the intended software implementation approach for the project.
 
 ## Sensor Integration
+The two interfaces that are required for implementation is BLE and UWB. 
+The DWM1001 development board is based on the DW1000 Ultra Wideband (UWB) transceiver IC, which is an IEEE 802.15.4-2011 UWB
+implementation. It integrates a UWB and Bluetooth® antenna, all RF circuitry, a Nordic Semiconductor nRF52832 and a motion sensor. <br />
+![](https://github.com/Hellymaw/ragnarok-red/blob/main/wiki/PBlock.JPG?raw=true) <br />
+[DWM1001 Schematic](https://www.decawave.com/dwm1001/schematic/) <br />
+
+[BLE](http://mynewt.apache.org/latest/network/index.html#) is supported in Mynewt. BLE mesh is supported through NimBLE which provides various examples on how to setup. Driver support [apache-mynewt-core>nimble](https://github.com/apache/mynewt-nimble) for the nrf52 MCU. 
+The [UWB DW1000](https://github.com/Decawave/uwb-core) is also supported in Mynewt.
+
+Once the UWB device is setup, ranging information can be gathered `<uwb_rng/uwb_rng.h>`. Similarly, RSSI is gathered through BLE advertising/connection between the tag and relay nodes.
 
 ## Wireless Network Communication
 
