@@ -17,4 +17,4 @@ I will be working on making the BLE mesh provisioning data persistent on the mes
 I will be working on the transmission on BLE mesh data between node, which will consider the packets and the sensor data transmission. In addition, I will complete  a poster that shows an overview about the project, the aims that we had at the beginning and the results we were able to achieve by the end of the project.
 
 ### James Debeyser (44805209)
-I will be developing the PC software in python to receive serial data, process it and send it to the web dashboard. I will also setup the web dashboard and map to track RSSI and UWB positioning. I will also work on the BLE Mesh network which involves setting up UUID and associated placement for distance calculations and sensor data transmission.
+I will be developing the PC software in python to receive serial data, process it and send it to the web dashboard. The web dashboard will have a map to track RSSI and UWB positioning. I will also work on the BLE Mesh network which involves setting up BLE advertising, associating unique identifiers for placement and distance calculations and sensor data transmission.
