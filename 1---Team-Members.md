@@ -1,7 +1,7 @@
-### Aaron Helmore (44821526)
+### Aaron Helmore 
 
-### Thulith Wilfred
+### Thulith Wilfred (44280422)
 
 ### Samih El Shoghri
 
-### James Debeyser
+### James Debeyser 
