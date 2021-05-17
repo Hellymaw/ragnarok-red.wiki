@@ -42,11 +42,13 @@ In addition to publishing and subscription based communication, the mesh network
 ![](http://mynewt.apache.org/latest/_images/mesh_topology.jpg)
 
 Definitions are provided by mynewt and are as follows:  <br />
-    •	 Relay - receive and retransmit mesh messages over the advertising bearer to enable larger networks  <br />
-    •	Proxy - receive and retransmit mesh messages between GATT and advertising bearers.  <br />
-    •	Low Power - operate within a mesh network at significantly reduced receiver duty cycles only in conjunction with a node supporting the Friend 
-        feature  <br />
-    •	Friend - the ability to help a node supporting the Low Power feature to operate by storing messages destined for those nodes  <br />
+<ul>
+<li>Relay - receive and retransmit mesh messages over the advertising bearer to enable larger networks</li>
+<li>Proxy - receive and retransmit mesh messages between GATT and advertising bearers.</li>
+<li>Low Power - operate within a mesh network at significantly reduced receiver duty cycles only in conjunction with a node supporting the Friend 
+        feature</li>
+<li>Friend - the ability to help a node supporting the Low Power feature to operate by storing messages destined for those nodes</li>
+</ul>
 
 
 ## Algorithms Used <br />
