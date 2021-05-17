@@ -6,19 +6,19 @@ The aim of this project is to use UWB and Bluetooth to localize a person within 
 
 
 1. ~20cm Localisation accuracy:
-	-Using UWB, the network is able to localise ‘tags’ (mobile devices) to a fine grain ranging accuracy of at least 20cm. Using RSSI ranging for additional course grain ranging (~2m accuracy). 
+	Using UWB, the network is able to localise ‘tags’ (mobile devices) to a fine grain ranging accuracy of at least 20cm. Using RSSI ranging for additional course grain ranging (~2m accuracy). 
 
 2. Minimising the nodes required for localisation:
-	-Using less than 8 nodes to accurately localise a tag, allowing for at-least 2 tags to be tracked simultaneously. 
+	Using less than 8 nodes to accurately localise a tag, allowing for at-least 2 tags to be tracked simultaneously. 
 
 3. Persistent BLE Mesh provisioning:
-	-Once provisioned, the nodes are required to remember their association to the BLE mesh network. That is, power cycling the device should allow for the device to reconnect to the mesh without needing to be re-provisioned (Mesh key retained in non-volatile memory).  
+	Once provisioned, the nodes are required to remember their association to the BLE mesh network. That is, power cycling the device should allow for the device to reconnect to the mesh without needing to be re-provisioned (Mesh key retained in non-volatile memory).  
 
 4. Scalability for tag tracking:
-	-Implementing a base framework, such that multiple tags can be tracked. Using Reverse Time Difference of Arrival (RTDOA), with active (sends UWB signals) static nodes and a passive (Only receives UWB signals) tags, where the the tag would compute ranging data and relay it back using the mesh network back to a base station. 
+	Implementing a base framework, such that multiple tags can be tracked. Using Reverse Time Difference of Arrival (RTDOA), with active (sends UWB signals) static nodes and a passive (Only receives UWB signals) tags, where the the tag would compute ranging data and relay it back using the mesh network back to a base station. 
 
 5. Web-Dashboard to display localisation map and ranging information:
-	-Location of tags able to be seen on web dashboard in close to real time (~2s update time)
+	Location of tags able to be seen on web dashboard in close to real time (~2s update time)
 
 ## System Overview 
 
