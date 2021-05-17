@@ -15,7 +15,7 @@ The aim of this project is to use UWB and Bluetooth to localize a person within 
 	Once provisioned, the nodes are required to remember their association to the BLE mesh network. That is, power cycling the device should allow for the device to reconnect to the mesh without needing to be re-provisioned (Mesh key retained in non-volatile memory).  
 
 4. Scalability for tag tracking: <br />
-	Implementing a base framework, such that multiple tags can be tracked. Using Reverse Time Difference of Arrival (RTDOA), with active (sends UWB signals) static nodes and a passive (Only receives UWB signals) tags, where the the tag would compute ranging data and relay it back using the mesh network back to a base station. 
+	Implementing a base framework, such that multiple tags can be tracked. Using Reverse Time Difference of Arrival (RTDOA), with active (sends UWB signals) static nodes and a passive (Only receives UWB signals) tags, where the the tag would compute ranging data and relay it back using the mesh network back to a base station. TODO: Change this to not mention RTDoA
 
 5. Web-Dashboard to display localization map and ranging information: <br />
 	Location of tags able to be seen on web dashboard in close to real time (~2s update time)
