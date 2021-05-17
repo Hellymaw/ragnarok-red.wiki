@@ -14,7 +14,7 @@ I will be working on making the BLE mesh provisioning data persistent on the mes
 3. Assisting team members with implementing BLE mesh network where possible.  <br />
 
 ### Samih El Shoghri (45355318)
-I will be working on the transmission on BlE mesh data between node, which will consider the packets and ........ In addition, I will complete  a poster that shows an overview about the project, the aims that we had at the beginning and the results we were able to achieve by the end of the project.
+I will be working on the transmission on BLE mesh data between node, which will consider the packets and the sensor data transmission. In addition, I will complete  a poster that shows an overview about the project, the aims that we had at the beginning and the results we were able to achieve by the end of the project.
 
 ### James Debeyser (44805209)
 - BLE Mesh data TX
