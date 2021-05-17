@@ -30,4 +30,7 @@ The aim of this project is to use UWB and Bluetooth to localize a person within 
 
 ## Wireless Network Communication
 
-## Algorithms Used
+## Algorithms Used <br />
+UWB Ranging Algorithm: Reverse Time Difference of Arrival (RTDOA).  <br />
+
+RSSI Ranging Algorithm: Multi-lateralisation with weighted Kalman filtering.  <br />
