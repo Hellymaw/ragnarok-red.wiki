@@ -1,5 +1,5 @@
 ### Introducing Ragnarok_Red...
-![teamphoto](https://user-images.githubusercontent.com/36925352/118476991-8c5bea00-b751-11eb-92ef-728be3af6ee0.png)
+![teamphoto22](https://user-images.githubusercontent.com/36925352/118477670-48b5b000-b752-11eb-93f7-70c42064fe1d.png)
 
 
 ### Aaron Helmore (44821526)
