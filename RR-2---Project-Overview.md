@@ -47,7 +47,8 @@ This project will use a BLE mesh network to pass location information from tags 
 The nodes in the network follow a ring topology where one node is designated as "master" which synchronises the "slaves" in the network. It does this through the use of Clock Check Packets (CCP) as per in the `decawave-uwb-apps` repositories `rtdoa_node` example. The UWB is sent via the DW1000 radio using the modules mode 2, which can be seen below:
 
 | Data Rate | PRF (MHz) | Preamble (Symbols) | Data Length (B) | Packet Duration (us) | 
-| Mode 2    | 16        | 128      | 12          | 152
+| ---       | ---       | ---      | ---         | ---- |
+| Mode 2    | 16        | 128      | 12          | 152 |
 
 
 ## Algorithms Used <br />
