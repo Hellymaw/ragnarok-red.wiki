@@ -5,7 +5,7 @@ The aim of this project is to use UWB and Bluetooth to localize a person within 
 ## Key Performance Indicators
 
 
-1. ~20cm Localization accuracy: <br />
+1. ~20cm Localization Accuracy: <br />
 	Using UWB, the network is able to localize ‘tags’ (mobile devices) to a fine grain ranging accuracy of at least 20cm. Using RSSI ranging for additional course grain ranging (~2m accuracy). 
 
 2. Minimizing the nodes required for localization: <br />
