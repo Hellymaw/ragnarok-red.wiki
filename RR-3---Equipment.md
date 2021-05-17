@@ -1,6 +1,6 @@
 For this project the required equipment is:
 - 10x Decawave/Quroa DWM1001 UWB Dev board
-- Multitude of portable USB battery banks
+- 10x Portable USB battery banks
 - PC 
 
 
