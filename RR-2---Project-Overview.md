@@ -40,7 +40,7 @@ The hardware used in this project is based on the DWM10001C module. The module c
 This project will use a BLE mesh network to pass location information from tags to a "base". As such the network will follow an ad-hoc mesh network topology. The network will make use of the Bluetooth SIG Generic Location Client/Server model where the "base" (client) will subscribe to the tag (server). The other nodes in the network will be configured as relays so the "base" can retrieve the state of the tag outside of the tags immediate range. Due to the web dashboard having a throughput limit of ~1 upload per 2 seconds the data rate required is expected to be, at it's maximum, 5 messages per second.
 
 
-![test](/images/4011_net_tx_diag.jgp)
+[https://github.com/Hellymaw/ragnarok-red.wiki.git/images/4011_net_tx_diag.jgp]
 **MAYBE LOOK AT THIS...... What is the message transmission sequencing from different nodes to the base? Do we need offsets?**
 
 
