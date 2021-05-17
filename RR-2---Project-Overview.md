@@ -52,7 +52,7 @@ Definitions are provided by mynewt and are as follows:  <br />
 
 
 ## Algorithms Used <br />
-- Multilaterisation <br />
-Multilaterisation is used in this project for localization with both UWB and BLE signals. For the UWB it is used in conjunction with ranging information gathered using Reverse Time Difference of Arrival (RTDoA), whereas for BLE it is used with ranging information estimated via the BLE RSSI.
-- Kalman <br />
+- Multilaterization: <br />
+Multilaterization is used in this project for localization with both UWB and BLE signals. For the UWB it is used in conjunction with ranging information gathered using Reverse Time Difference of Arrival (RTDoA), whereas for BLE it is used with ranging information estimated via the BLE RSSI.
+- Kalman Filter: <br />
 A Kalman filter will be used in order to filter the received RSSI values as due to multipath propagation the received BLE RSSI values are expected to fluctuate wildly
