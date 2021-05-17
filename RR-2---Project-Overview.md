@@ -1,6 +1,8 @@
 ## Description
 
-The aim of this project is to use UWB and Bluetooth to localize a person within a few rooms in a location while minimizing the number of nodes required. 
+This project involves developing a network of UWB/Bluetooth (DWM1001C) transceivers to track multiple people, across a few rooms and corridors of a building floor (level 2/3 of GP South). The aim is to minimise the number of nodes required to provide sufficient tracking of an individual/individuals. <br /> 
+This will be achieved by using a BLE mesh network containing advertising nodes, relays and a base station. The base station will receive the “flood” of information from the mesh network, process it and display it to an online application. <br />
+The online dashboard application will display the location of the user in a predetermined grid space, indicating RSSI and UWB ranging methods. <br />
 
 ## Key Performance Indicators
 
@@ -36,7 +38,7 @@ The hardware used in this project is based on the DWM10001C module. The module c
 This project will use a BLE mesh network to pass information to a “base”.  <br />
 Mynewt RTDOA_TAG and RTDOA_NODE are used as a basis for the network communication. Mesh implements Publish and Subscription based communication. A publisher sends messages to only nodes that have subscribed to it.   <br />
 The standard uses BLE advertising and scanning as an underlying technology to implement communication.  <br />
-In addition to publishing and subscription based communication, the mesh network uses flooding – a mechanism that ensures each node in the network repeats incoming messages which are relayed further until reaching the destination node. This is the primary point of implementation for us.  <br />
+In addition to publishing and subscription based communication, the mesh network uses flooding – a mechanism that ensures each node in the network repeats incoming messages which are relayed further until reaching the destination node. These techniques are what fundamentally make up a mesh network.  <br />
 
 
 ![](http://mynewt.apache.org/latest/_images/mesh_topology.jpg)
