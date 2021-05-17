@@ -1,4 +1,4 @@
-##Introducing Ragnarok_Red
+## Introducing Ragnarok_Red
 ![teamphoto](https://user-images.githubusercontent.com/36925352/118476991-8c5bea00-b751-11eb-92ef-728be3af6ee0.png)
 
 
