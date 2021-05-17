@@ -22,7 +22,9 @@ The aim of this project is to use UWB and Bluetooth to localize a person within 
 
 ## System Overview 
 
+The hardware used in this project is based on the DWM10001C module. The module contains a DW1000 (Radio IC), an nRF52832 and a 3-axis accelerometer. The module is implemented on the DWM1001 development board as a complete package. <br />
 
+Hardware Architecture Diagram<br />
 
 ## Sensor Integration
 
