@@ -33,19 +33,19 @@ The hardware used in this project is based on the DWM10001C module. The module c
 
 ## Wireless Network Communication
 
-This project will use a BLE mesh network to pass information to a “base”.
-Mynewt RTDOA_TAG and RTDOA_NODE are used as a basis for the network communication. Mesh implements Publish and Subscription based communication. A publisher sends messages to only nodes that have subscribed to it.  
-The standard uses BLE advertising and scanning as an underlying technology to implement communication. 
-In addition to publishing and subscription based communication, the mesh network uses flooding – a mechanism that ensures each node in the network repeats incoming messages which are relayed further until reaching the destination node. This is the primary point of implementation for us. 
+This project will use a BLE mesh network to pass information to a “base”.  <br />
+Mynewt RTDOA_TAG and RTDOA_NODE are used as a basis for the network communication. Mesh implements Publish and Subscription based communication. A publisher sends messages to only nodes that have subscribed to it.   <br />
+The standard uses BLE advertising and scanning as an underlying technology to implement communication.  <br />
+In addition to publishing and subscription based communication, the mesh network uses flooding – a mechanism that ensures each node in the network repeats incoming messages which are relayed further until reaching the destination node. This is the primary point of implementation for us.  <br />
 
 
 ![](http://mynewt.apache.org/latest/_images/mesh_topology.jpg)
 
-Definitions are provided by mynewt and are as follows:
-•	 Relay - receive and retransmit mesh messages over the advertising bearer to enable larger networks
-•	Proxy - receive and retransmit mesh messages between GATT and advertising bearers.
-•	Low Power - operate within a mesh network at significantly reduced receiver duty cycles only in conjunction with a node supporting the Friend feature
-•	Friend - the ability to help a node supporting the Low Power feature to operate by storing messages destined for those nodes
+Definitions are provided by mynewt and are as follows:  <br />
+•	 Relay - receive and retransmit mesh messages over the advertising bearer to enable larger networks  <br />
+•	Proxy - receive and retransmit mesh messages between GATT and advertising bearers.  <br />
+•	Low Power - operate within a mesh network at significantly reduced receiver duty cycles only in conjunction with a node supporting the Friend feature  <br />
+•	Friend - the ability to help a node supporting the Low Power feature to operate by storing messages destined for those nodes  <br />
 
 
 ## Algorithms Used <br />
