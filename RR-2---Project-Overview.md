@@ -35,25 +35,12 @@ The hardware used in this project is based on the DWM10001C module. The module c
 
 ## Wireless Network Communication
 
-This project will use a BLE mesh network to pass information to a “base”.  <br />
-Mynewt RTDOA_TAG and RTDOA_NODE are used as a basis for the network communication. Mesh implements Publish and Subscription based communication. A publisher sends messages to only nodes that have subscribed to it.   <br />
-The standard uses BLE advertising and scanning as an underlying technology to implement communication.  <br />
-In addition to publishing and subscription based communication, the mesh network uses flooding – a mechanism that ensures each node in the network repeats incoming messages which are relayed further until reaching the destination node. These techniques are what fundamentally make up a mesh network.  <br />
+### Bluetooth
+
+This project will use a BLE mesh network to pass location information from tags to a "base". As such the network will follow an ad-hoc mesh network topology. The network will make use of the Bluetooth SIG Generic Location Client/Server model where the "base" (client) will subscribe to the tag (server). The other nodes in the network will be configured as relays so the "base" can retrieve the state of the tag outside of the tags immediate range. Due to the web dashboard having a throughput limit of ~1 upload per 2 seconds the data rate required is expected to be, at it's maximum, 5 messages per second.
 
 
-![](http://mynewt.apache.org/latest/_images/mesh_topology.jpg)
-
-Definitions are provided by mynewt and are as follows:  <br />
-<ul>
-<li>Relay - receive and retransmit mesh messages over the advertising bearer to enable larger networks</li>
-<li>Proxy - receive and retransmit mesh messages between GATT and advertising bearers.</li>
-<li>Low Power - operate within a mesh network at significantly reduced receiver duty cycles only in conjunction with a node supporting the Friend 
-        feature</li>
-<li>Friend - the ability to help a node supporting the Low Power feature to operate by storing messages destined for those nodes</li>
-</ul>
-
-The network data rate is variable. The number of hops required to reach the "base" node will govern how fast the packet of origin can be received and processed. 
-Tago - the online dashboard application - has a data rate cap of 7000/h which is roughly a transmission every 2 seconds. This also depends on the number of nodes being tracked. More nodes will decrease the transmission rate.
+[[/images/4011_net_tx_diag.jgp]]
 **MAYBE LOOK AT THIS...... What is the message transmission sequencing from different nodes to the base? Do we need offsets?**
 
 
