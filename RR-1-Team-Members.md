@@ -7,13 +7,10 @@ I will be working on making the BLE mesh provisioning data persistent on the mes
 
 ### Thulith Wilfred (44280422)
 - Moral Support
-- Additionally, I will primarily be working on implementing the reverse time difference of arrival algorithm (RTDOA) on static and tag/mobile devices. This includes;
-> 1.  Implementing a master node that will synchronize slave nodes using UWB Clock Calibration Packets (CCP) br />
-> 2.  Slave nodes that can be synchronized using CCP from a master node <br />
-> 3.  Implementing RTDOA algorithm on to a tag (mobile device), and computing ranging information onboard. 
-
- over slave nodes and a master node that will communicate to slaves using UWB CCP packets to time synchronize slave signal triggers. 
--
+1. Additionally, I will primarily be working on implementing the reverse time difference of arrival algorithm (RTDOA) on static and tag/mobile devices. This includes;
+  1.  Implementing a master node that will synchronize slave nodes using UWB Clock Calibration Packets (CCP) br />
+  2.  Slave nodes that can be synchronized using CCP from a master node <br />
+  3.  Implementing RTDOA algorithm on to a tag (mobile device), and computing ranging information onboard. 
 
 ### Samih El Shoghri (45355318)
 - Poster
