@@ -30,7 +30,7 @@ The hardware used in this project is based on the DWM10001C module. The module c
 ### Hardware Architecture Diagram<br />
 
 ## Sensor Integration
-
+![](http://mynewt.apache.org/latest/_images/mesh_topology.jpg)
 
 
 ## Wireless Network Communication
