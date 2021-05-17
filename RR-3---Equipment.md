@@ -5,3 +5,4 @@ For this project the required equipment is:
 - MyNewt OS
 - Python Script for data collation and manipulation
 - Tago Web Dashboard Interface
+- Coffee 
