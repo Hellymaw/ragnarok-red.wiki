@@ -41,22 +41,13 @@ This project will use a BLE mesh network to pass location information from tags 
 
 
 ![4011_net_tx_diag](https://user-images.githubusercontent.com/42936055/118468111-c7592000-b747-11eb-951a-5a58b560f6cc.jpg) <br />
-**MAYBE LOOK AT THIS...... What is the message transmission sequencing from different nodes to the base? Do we need offsets?**
 
+### Ultra Wide Beam (UWB)
 
-This project will use a BLE mesh network to pass information to a “base”, as such it will follow an ad-hoc mesh network topology.
+The nodes in the network follow a ring topology where one node is designated as "master" which synchronises the "slaves" in the network. It does this through the use of Clock Check Packets (CCP) as per in the `decawave-uwb-apps` repositories `rtdoa_node` example. The UWB is sent via the DW1000 radio using the modules mode 2, which can be seen below:
 
-The BLE mesh network will use a XXXX model, transfering timestamped data from the tags to the base.
-
-In order to time synchronise the sending of UWB signals, the `Decawave-uwb-apps` `rtdoa_node` example has been used as it uses a "master" node to synchronise "slave" nodes through the use of clock check packets (CCP).
-
-Mynewt RTDOA_TAG and RTDOA_NODE are used as a basis for the network communication. Mesh implements Publish and Subscription based communication. A publisher sends messages to only nodes that have subscribed to it.
-The standard uses BLE advertising and scanning as an underlying technology to implement communication.
-In addition to publishing and subscription based communication, the mesh network uses flooding – a mechanism that ensures each node in the network repeats incoming messages which are relayed further until reaching the destination node. These techniques are what fundamentally make up a mesh network.
-
-
-
-
+| Data Rate | PRF (MHz) | Preamble (Symbols) | Data Length (B) | Packet Duration (us) | 
+| Mode 2    | 16        | 128      | 12          | 152
 
 
 ## Algorithms Used <br />
