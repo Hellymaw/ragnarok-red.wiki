@@ -52,6 +52,7 @@ Definitions are provided by mynewt and are as follows:  <br />
 
 
 ## Algorithms Used <br />
-UWB Ranging Algorithm: Reverse Time Difference of Arrival (RTDOA).  <br />
-
-RSSI Ranging Algorithm: Multi-lateralisation with weighted Kalman filtering.  <br />
+- Multilaterisation <br />
+Multilaterisation is used in this project for localization with both UWB and BLE signals. For the UWB it is used in conjunction with ranging information gathered using Reverse Time Difference of Arrival (RTDoA), whereas for BLE it is used with ranging information estimated via the BLE RSSI.
+- Kalman <br />
+A Kalman filter will be used in order to filter the received RSSI values as due to multipath propagation the received BLE RSSI values are expected to fluctuate wildly
