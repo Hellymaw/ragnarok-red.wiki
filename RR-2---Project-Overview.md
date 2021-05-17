@@ -52,6 +52,9 @@ Definitions are provided by mynewt and are as follows:  <br />
 <li>Friend - the ability to help a node supporting the Low Power feature to operate by storing messages destined for those nodes</li>
 </ul>
 
+The network data rate is variable. The number of hops required to reach the "base" node will govern how fast the packet of origin can be received and processed. 
+Tago - the online dashboard application - has a data rate cap of 7000/h which is roughly a transmission every 2 seconds. This also depends on the number of nodes being tracked. More nodes will decrease the transmission rate.
+**MAYBE LOOK AT THIS...... What is the message transmission sequencing from different nodes to the base? Do we need offsets?**
 
 ## Algorithms Used <br />
 - Multilaterization: <br />
