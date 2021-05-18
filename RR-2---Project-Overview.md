@@ -30,11 +30,11 @@ The hardware used in this project is based on the DWM10001C module. The module c
 
 ### Top Level System Integration <br />
 ![1](https://user-images.githubusercontent.com/36925352/118572591-28263e00-b7c4-11eb-95e8-698ea83bb945.png) <br />
-The figure above, the intended approach for integrating project sub-systems.
+The figure above, shows the intended approach for integrating project sub-systems.
 
 ### Top Level Software Overview<br />
 ![image](https://user-images.githubusercontent.com/36925352/118474504-7e589a00-b74e-11eb-9fa1-a103c854afb2.png) <br />
-The figure above, shows the intended software implementation approach for the project.
+The figure above, shows the intended software implementation approach for the project for different device types (Master Node, Slave Node and Tag).
 
 ## Sensor Integration
 The two interfaces that are required for implementation is BLE and UWB. 
