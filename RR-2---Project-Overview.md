@@ -29,7 +29,7 @@ The online dashboard application will display the location of the user in a pred
 The hardware used in this project is based on the DWM10001C module. The module contains a DW1000 (Radio IC), an nRF52832 and a 3-axis accelerometer. The module is implemented on the DWM1001 development board as a complete package. <br />
 
 ### Top Level System Integration <br />
-
+![1](https://user-images.githubusercontent.com/36925352/118572591-28263e00-b7c4-11eb-95e8-698ea83bb945.png)
 The figure above, the intended approach for integrating project sub-systems.
 
 ### Top Level Software Overview<br />
