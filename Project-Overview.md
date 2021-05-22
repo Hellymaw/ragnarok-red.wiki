@@ -7,7 +7,7 @@ The online dashboard application will display the location of the user in a pred
 ## Key Performance Indicators
 
 
-1. ~20cm Localization Accuracy: <br />
+1. ~1m Localization Accuracy: <br />
 	Using UWB, the network is able to localize ‘tags’ (mobile devices) to a fine grain ranging accuracy of at least 20cm. Using RSSI ranging for additional course grain ranging (~2m accuracy). 
 
 2. Minimizing the nodes required for localization: <br />
