@@ -18,5 +18,14 @@ Finally cracked persistent BLE mesh keys/settings. Unsure of what I fixed but it
 
 ## BLE Mesh
 
-Custom Vendor Server/Client model created to handle the publishing/subscribing for sending 2 tag ranging values. Verified as working.
-Also a BLE mesh enabled blinky LED was added so that the connection to nodes in the mesh can be visually inspected. This blinky works via the Bluetooth SIG BLE Mesh Generic OnOff Server Model.
+Custom Vendor Server/Client model created to handle the publishing/subscribing for sending 2 tag ranging values. Verified as working. Also a BLE mesh enabled blinky LED was added so that the connection to nodes in the mesh can be visually inspected. This blinky works via the Bluetooth SIG BLE Mesh Generic OnOff Server Model.
+
+## RTDOA Measure Onboard difference of distance calculation. 
+
+A tag device is now able to calculate difference of distances between a master node and a slave node relative to the position of the tag. 
+
+## TDMA Time Sync 
+
+A Master node is able to contact all active slaves using UWB and synchronize their communication channels based on allocated TDMA time slots. This ensures that only a selected slave is broadcasting UWB at a time (where a tag would always be listening and taking time stamps in the TDMA slot).
+
+
