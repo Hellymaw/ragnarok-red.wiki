@@ -28,4 +28,15 @@ A tag device is now able to calculate difference of distances between a master n
 
 A Master node is able to contact all active slaves using UWB and synchronize their communication channels based on allocated TDMA time slots. This ensures that only a selected slave is broadcasting UWB at a time (where a tag would always be listening and taking time stamps in the TDMA slot).
 
+# Progress as of 22/05/2021
 
+## PC Data Processing and ML Integration
+
+Developed a multilateration algorithm to process UWB data. Based off of getting UWB position between Slave and Master, generating a tangent line representing constant magnitude and finding intersections of all of slave tangent slave lines. Average of data point is then calculated to produce final x,y coordinate. 
+Reproduced RSSI/Kalman filter from stage 3 to process RSSI values. 
+Threading developed to improve performance.
+
+
+## Web Dashboard
+
+Using TagoIO, we have developed a dynamic/nice/variable positioning system that displays the locations of atleast 2 tags. The map is updated at a rate of ~2Hz. 
