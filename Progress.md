@@ -40,3 +40,7 @@ Threading developed to improve performance.
 ## Web Dashboard
 
 Using TagoIO, we have developed a dynamic/nice/variable positioning system that displays the locations of atleast 2 tags. The map is updated at a rate of ~2Hz. 
+
+# Progress as of 24/05/2021
+
+Testing all sub-systems together and recording footage of a functional demo where 2 tags can be seen moving on the TagoIO preset grid. 
