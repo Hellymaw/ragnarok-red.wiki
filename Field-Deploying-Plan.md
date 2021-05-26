@@ -1,4 +1,4 @@
-#PC 
+# PC 
 ## Dynamically adjustable grid sizes. 
 
 Once all slave nodes have been deployed in their respective positions on a selected grid. The PC data processing program will request distancing information between these nodes. This allows for us to use a grid that can change in size, with minimal end-user configuration required. 
