@@ -14,7 +14,6 @@ The figure above shows a valid deployment case, where all nodes are on the outer
 
 
 # Firmware Deployment Guide
-
 >1. Clone this repository, and install myNewt OS
 >2. Apply required changes stated within the root readme.md file and the /embedded/readme.md
 >3. Follow the build instruction on the embedded readme to build and flash firmware
