@@ -1,7 +1,7 @@
 # PC 
 ## Dynamically adjustable grid sizes. 
 
-Once all slave nodes have been deployed in their respective positions on a selected grid. The PC data processing program will request distancing information between these nodes. This allows for us to use a grid that can change in size, with minimal end-user configuration required. 
+Slave nodes are deployed in their respective positions on a selected grid. The PC data processing program will request the number of slaves, positions and ids to dynamically calculate distancing information. It will also request the maximum grid size to normalize the data passed to the web interface. By having these input constraints, minimal end-user configuration is required. 
 
 # Deployment of master and Slave Nodes.  
 
